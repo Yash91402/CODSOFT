@@ -1,0 +1,16 @@
+{
+  "name": "image-captioning-ai",
+  "version": "1.0.0",
+  "description": "Local image captioning web app with browser-based image analysis.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "image-captioning",
+    "ai",
+    "javascript"
+  ],
+  "author": "",
+  "license": "MIT"
+}

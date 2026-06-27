@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic-Tac-Toe AI</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="hero" aria-labelledby="page-title">
+        <p class="eyebrow">Task 2</p>
+        <h1 id="page-title">Tic-Tac-Toe AI</h1>
+        <p>
+          Play against an unbeatable AI powered by the Minimax search algorithm.
+          You are X. The computer is O.
+        </p>
+      </section>
+
+      <section class="game-panel" aria-label="Tic-Tac-Toe game">
+        <div class="scoreboard" aria-label="Scoreboard">
+          <div>
+            <span class="score-label">You</span>
+            <strong id="humanScore">0</strong>
+          </div>
+          <div>
+            <span class="score-label">Draws</span>
+            <strong id="drawScore">0</strong>
+          </div>
+          <div>
+            <span class="score-label">AI</span>
+            <strong id="aiScore">0</strong>
+          </div>
+        </div>
+
+        <p id="status" class="status" role="status" aria-live="polite">
+          Your turn. Choose a square.
+        </p>
+
+        <div id="board" class="board" aria-label="Game board"></div>
+
+        <div class="actions">
+          <button id="resetRound" type="button">New Round</button>
+          <button id="resetScores" type="button" class="secondary">Reset Scores</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
